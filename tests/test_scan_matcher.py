@@ -1,3 +1,11 @@
+"""
+Test cases for the scan matcher.
+
+Author
+------
+Nantha Kumar Sunder
+"""
+
 import pytest
 import numpy as np
 from correlative_scan_matcher.scan_matcher import ScanMatcher
@@ -59,7 +67,9 @@ class TestScanMatcher:
     ):
         """Test match method with invalid map point cloud shape."""
         invalid_map = np.random.rand(3, 10)  # 3D instead of 2D
-        with pytest.raises(ValueError, match="Invalid map point cloud. Expected 2D points"):
+        with pytest.raises(
+            ValueError, match="Invalid map point cloud. Expected 2D points"
+        ):
             scan_matcher.match(
                 invalid_map, sample_scan_data, sample_pose, sample_search_window
             )

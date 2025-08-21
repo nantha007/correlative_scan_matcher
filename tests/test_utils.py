@@ -1,3 +1,11 @@
+"""
+Test cases for the utility functions.
+
+Author
+------
+Nantha Kumar Sunder
+"""
+
 import numpy as np
 from correlative_scan_matcher.utils import theta_to_rot, transform_scan
 
@@ -58,4 +66,3 @@ class TestUtils:
         transformed = transform_scan(scan, pose)
         expected = np.array([[2.0], [4.0]])  # R*[1,0] + [2,3] = [2,4]
         np.testing.assert_array_almost_equal(transformed, expected)
-
