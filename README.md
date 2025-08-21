@@ -50,3 +50,7 @@ Tested on Ubuntu 24.04 LTS and python version 3.10.
 
 - "Real-Time Correlative Scan Matching" by Olson 2009.
 - University of Freiburg's Lidar dataset.
+
+## TODO
+
+- [ ] Sphinx documentation
